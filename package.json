@@ -1,0 +1,17 @@
+{
+  "name": "sdet-devops-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test/*.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "axios": "^1.13.2",
+    "chai": "^4.3.7",
+    "mocha": "^11.7.5"
+  }
+}
